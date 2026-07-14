@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Python package distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDE/editor files
+.vscode/
+*.swp
+*.swo
+*.tmp
+
+# Dataset and output files
+*.csv
+*.xlsx
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# macOS files
+.DS_Store
+
+# Windows files
+Thumbs.db
+
+# Optional: local config
+*.local
