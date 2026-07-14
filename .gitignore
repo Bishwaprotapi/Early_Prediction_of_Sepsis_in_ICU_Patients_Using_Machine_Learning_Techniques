@@ -43,3 +43,6 @@ Thumbs.db
 
 # Optional: local config
 *.local
+
+# Ignore nested notebook repository folder
+Early_Prediction_of_Sepsis_in_ICU_Patients_Using_Machine_Learning_Techniques/
